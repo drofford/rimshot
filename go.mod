@@ -1,3 +1,3 @@
-module github.com/droffo/rimshot
+module github.com/drofford/rimshot
 
 go 1.25.1
