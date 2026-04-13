@@ -3,3 +3,4 @@ bin/
 
 # Added by goreleaser init:
 dist/
+*.sha256
