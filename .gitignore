@@ -7,3 +7,8 @@ dist/
 *.sha256
 .*.sha256
 
+# Added by go-env.sh: project-local Go toolchain caches
+.gocache/
+.gopath/
+.hermit-cache/
+
