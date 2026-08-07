@@ -1,6 +1,9 @@
 bin/
 .*.sw?
+rimshot
 
 # Added by goreleaser init:
 dist/
 *.sha256
+.*.sha256
+
